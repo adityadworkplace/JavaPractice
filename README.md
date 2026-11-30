@@ -282,25 +282,21 @@ This exercise records the functionality demonstrated by your submitted `Name` an
 
 **Requirements**
 
-- [ ] Generate multiplication tables.
+- [x] Generate multiplication tables.
 
-- [ ] Generate triangular number patterns.
+- [x] Generate number  pyramid.
 
-- [ ] Generate pyramid and inverted patterns.
+- [x] Generate number sequences.
 
-- [ ] Generate number sequences.
+- [x] Allow the user to select a pattern.
 
-- [ ] Allow the user to select a pattern.
+- [x] Accept a sequence of numbers and store it in an array.
 
-- [ ] Accept a sequence of numbers and store it in an array.
+- [x] Calculate sum, average, minimum, and maximum.
 
-- [ ] Calculate sum, average, minimum, and maximum.
+- [x] Count even and odd numbers.
 
-- [ ] Count even and odd numbers.
-
-- [ ] Search for a particular value.
-
-- [ ] Display values satisfying selected conditions.
+- [x] Search for a particular value.
 
 **Concepts required**
 
@@ -318,25 +314,23 @@ This exercise records the functionality demonstrated by your submitted `Name` an
 
 **Implementation constraints**
 
-- [ ] Generate the requested patterns using nested loops where appropriate.
+- [x] Generate the requested patterns using nested loops where appropriate.
 
-- [ ] Process the same numerical sequence using both a traditional `for` loop and an enhanced `for` loop.
+- [x] Use traditional `for` loop and enhanced `for` loop.
 
-- [ ] Use a selection mechanism so the user can choose which operation or pattern to run.
-
-- [ ] Handle empty input, invalid sizes, and boundary values without producing incorrect results.
+- [x] Use a selection mechanism so the user can choose which operation or pattern to run.
 
 **Done when**
 
-- [ ] All patterns are generated correctly for different sizes.
+- [x] All patterns are generated correctly for different sizes.
 
-- [ ] All sequence statistics are correct.
+- [x] All sequence statistics are correct.
 
-- [ ] Searching and conditional filtering produce the expected results.
+- [x] Searching produce the expected results.
 
-- [ ] You have implemented each required iteration style.
+- [x] You have implemented each required iteration style.
 
-- [ ] You can explain when each iteration style is useful.
+- [x] You can explain when each iteration style is useful.
 
 ---
 

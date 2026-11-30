@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class Guess {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
-        int result;
+        byte restart;
         do {
             System.out.print("The range for the generated number is 0 - X. Enter X: ");
             int nLimit = sc.nextInt();
@@ -32,8 +32,8 @@ public class Guess {
                 System.out.println("You reached the attempt limit. Limit: " + attemptLimit);
             }
             System.out.print("Enter 1 to restart the game: ");
-            result = sc.nextInt();
-        } while (result == 1);
+            restart = sc.nextInt();
+        } while (restart == 1);
         sc.close();
     }
 }
