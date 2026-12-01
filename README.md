@@ -14,7 +14,7 @@ Become proficient in Java programming and capable of independently developing re
 
 # Index
 
-## Track 1 — Java Programming
+## Track 1 - Java Programming
 
 - [Phase 1: Java Fundamentals](#phase-1-java-fundamentals)
 
@@ -24,7 +24,7 @@ Become proficient in Java programming and capable of independently developing re
 
 - [Phase 4: Java Tools, Testing and Engineering Practices](#phase-4-java-tools-testing-and-engineering-practices)
 
-## Track 2 — Backend Development
+## Track 2 - Backend Development
 
 - [Phase 5: SQL, Databases and JDBC](#phase-5-sql-databases-and-jdbc)
 
@@ -36,7 +36,7 @@ Become proficient in Java programming and capable of independently developing re
 
 - [Phase 9: Deployment and Production Practices](#phase-9-deployment-and-production-practices)
 
-## Track 3 — Independent Projects
+## Track 3 - Independent Projects
 
 - [Beginner Projects](#beginner-projects)
 
@@ -62,7 +62,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 
 ## Phase 1: Java Fundamentals
 
-### Exercise 1 — Development Environment and First Programs
+### Exercise 1 - Development Environment and First Programs
 
 **Concepts to learn**
 - JDK, JRE, and JVM.
@@ -91,7 +91,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 
 ---
 
-### Exercise 2 — Basic Programming and Input/Output
+### Exercise 2 - Basic Programming and Input/Output
 
 **Concepts to learn**
 - Variables and constants.
@@ -117,7 +117,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 
 ---
 
-### Exercise 3 — Conditional Logic and Calculator
+### Exercise 3 - Conditional Logic and Calculator
 
 **Concepts to learn**
 - Boolean expressions and comparison operators.
@@ -144,7 +144,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 
 ---
 
-### Exercise 4 — Loops and Number Analysis
+### Exercise 4 - Loops and Number Analysis
 
 **Concepts to learn**
 - `for` loops.
@@ -176,7 +176,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 
 ---
 
-### Exercise 5 — Loop Control and Interactive Programs
+### Exercise 5 - Loop Control and Interactive Programs
 
 **Concepts to learn**
 - Random number generation using `Math.random()` and `Random`.
@@ -204,7 +204,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 
 ---
 
-### Exercise 6 — Arrays and Iteration
+### Exercise 6 - Arrays and Iteration
 
 **Concepts to learn**
 - Arrays and their purpose.
@@ -239,7 +239,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 
 ## 4. Method Semantics and Recursion
 
-### Exercise 7 — Understand Method Behavior
+### Exercise 7 - Method Behavior
 
 **Purpose:** Cover method features that were not required by Exercises 1–6. This is a concept lab, not an algorithm-practice set.
 
@@ -254,11 +254,11 @@ The exercises introduce the language features needed to write Java programs. Do 
 - Recursion: base case, recursive case, call stack, and stack overflow.
 
 **Small implementation checks**
-- [ ] Overload a method with different parameter lists and explain which overload the compiler selects.
-- [ ] Demonstrate pass-by-value with a primitive and with an object reference.
-- [ ] Write one small recursive method, trace its calls, and identify its base case.
-- [ ] Use varargs in one method and explain how Java represents the arguments.
-- [ ] Demonstrate a `final` local variable or parameter and explain what `final` does and does not prevent.
+- [x] Overload a method with different parameter lists and explain which overload the compiler selects.
+- [x] Demonstrate pass-by-value with a primitive and with an object reference.
+- [x] Write one small recursive method, trace its calls, and identify its base case.
+- [x] Use varargs in one method and explain how Java represents the arguments.
+- [x] Demonstrate a `final` local variable or parameter and explain what `final` does and does not prevent.
 
 **Not required:** Reimplement factorial, Fibonacci, binary search, GCD/LCM, or a collection of number puzzles. Those are algorithm practice, not prerequisites for understanding Java methods.
 
@@ -268,7 +268,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 
 **Objective:** Understand how Java models state, behavior, object collaboration, and extensible types.
 
-### Exercise 8 — Classes, Constructors, and Encapsulation
+### Exercise 8 - Classes, Constructors, and Encapsulation
 
 **Concepts to learn**
 - Classes, objects, fields, and instance methods.
@@ -289,7 +289,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 - [ ] State cannot be changed through uncontrolled public field access.
 - [ ] You can explain object creation, initialization, and reference behavior.
 
-### Exercise 9 — Object Relationships and Composition
+### Exercise 9 - Object Relationships and Composition
 
 **Concepts to learn**
 - Association, aggregation, and composition.
@@ -306,7 +306,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 **Done when**
 - [ ] You can select and explain an appropriate relationship between domain objects.
 
-### Exercise 10 — Inheritance, Abstraction, and Polymorphism
+### Exercise 10 - Inheritance, Abstraction, and Polymorphism
 
 **Concepts to learn**
 - Inheritance and method overriding.
@@ -328,7 +328,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 - [ ] You can distinguish overloading from overriding and compile-time selection from runtime dispatch.
 - [ ] You can explain the trade-offs between interfaces, abstract classes, and composition.
 
-### Exercise 11 — Object Contracts and Immutability
+### Exercise 11 - Object Contracts and Immutability
 
 **Concepts to learn**
 - `Object` methods: `toString()`, `equals()`, and `hashCode()`.
@@ -355,7 +355,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 
 **Objective:** Understand the standard APIs and runtime behavior commonly used in Java applications.
 
-### Exercise 12 — Exception Handling and Resource Safety
+### Exercise 12 - Exception Handling and Resource Safety
 
 **Concepts to learn**
 - `Throwable`, `Error`, and `Exception`.
@@ -377,7 +377,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 - [ ] Invalid states are rejected and resources are reliably closed.
 - [ ] You can distinguish exceptional conditions from normal control flow.
 
-### Exercise 13 — Collections Framework
+### Exercise 13 - Collections Framework
 
 **Concepts to learn**
 - `Iterable`, `Collection`, and the collection hierarchy.
@@ -408,7 +408,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 
 **Not required:** Build a custom LRU cache, reimplement sorting algorithms, or solve stack/queue puzzle collections. Those are optional practice.
 
-### Exercise 14 — Generics and Type Safety
+### Exercise 14 - Generics and Type Safety
 
 **Concepts to learn**
 - Generic classes, interfaces, and methods.
@@ -428,7 +428,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 **Done when**
 - [ ] You can read and write common generic APIs without resorting to raw types or unsafe casts.
 
-### Exercise 15 — Functional Java, Lambdas, Streams, and Optional
+### Exercise 15 - Functional Java, Lambdas, Streams, and Optional
 
 **Concepts to learn**
 - Functional interfaces and `@FunctionalInterface`.
@@ -453,7 +453,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 - [ ] You can understand and write common stream pipelines and functional APIs.
 - [ ] You understand that streams are not collections and do not execute intermediate operations eagerly.
 
-### Exercise 16 — Modern Java Language and Standard APIs
+### Exercise 16 - Modern Java Language and Standard APIs
 
 **Concepts to learn**
 - Local variable type inference with `var` and its limitations.
@@ -477,7 +477,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 - [ ] You can recognize these features in modern Java code and choose them appropriately.
 - [ ] You know the difference between a local date/time and an instant on the timeline.
 
-### Exercise 17 — Java I/O, NIO, and Data Formats
+### Exercise 17 - Java I/O, NIO, and Data Formats
 
 **Concepts to learn**
 - Byte streams versus character streams.
@@ -500,7 +500,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 - [ ] You can select an appropriate API for file and data-format operations.
 - [ ] You understand why native Java serialization should not be used casually for untrusted data or public APIs.
 
-### Exercise 18 — Java Concurrency Fundamentals
+### Exercise 18 - Java Concurrency Fundamentals
 
 **Concepts to learn**
 - Process versus thread; thread lifecycle.
@@ -531,7 +531,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 - [ ] You can identify shared mutable state, race conditions, and basic deadlock risks.
 - [ ] You can choose between sequential execution, a thread pool, and asynchronous composition for a simple workload.
 
-### Exercise 19 — JVM and Runtime Fundamentals
+### Exercise 19 - JVM and Runtime Fundamentals
 
 **Concepts to learn**
 - Source code, compilation, bytecode, and execution.
@@ -554,7 +554,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 - [ ] You can describe how Java code moves from source to runtime execution.
 - [ ] You can gather basic evidence when investigating memory or runtime problems.
 
-### Exercise 20 — Annotations and Reflection
+### Exercise 20 - Annotations and Reflection
 
 **Concepts to learn**
 - Built-in annotations.
@@ -582,7 +582,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 
 **Objective:** Understand the minimum engineering tools needed to build and maintain Java applications.
 
-### Exercise 21 — Maven, Debugging, and Logging
+### Exercise 21 - Maven, Debugging, and Logging
 
 **Concepts to learn**
 - Maven project structure and `pom.xml`.
@@ -609,7 +609,7 @@ The exercises introduce the language features needed to write Java programs. Do 
 
 Git is already familiar and remains part of normal project work; no separate Git exercise is required. Gradle is an optional second build tool after Maven.
 
-### Exercise 22 — Java Testing Fundamentals
+### Exercise 22 - Java Testing Fundamentals
 
 **Concepts to learn**
 - Unit, integration, and end-to-end testing.
@@ -639,7 +639,7 @@ Git is already familiar and remains part of normal project work; no separate Git
 
 **Objective:** Understand relational data, database correctness, query behavior, and how Java applications communicate with databases.
 
-### Exercise 23 — Relational Database Design and SQL
+### Exercise 23 - Relational Database Design and SQL
 
 **Concepts to learn**
 - Relational model: tables, rows, columns, and data types.
@@ -672,7 +672,7 @@ Git is already familiar and remains part of normal project work; no separate Git
 - [ ] You can write and understand queries that join and aggregate related data.
 - [ ] You understand transaction guarantees and basic query-performance analysis.
 
-### Exercise 24 — JDBC and Connection Management
+### Exercise 24 - JDBC and Connection Management
 
 **Concepts to learn**
 - JDBC architecture and drivers.
@@ -699,7 +699,7 @@ Git is already familiar and remains part of normal project work; no separate Git
 
 **Objective:** Understand Spring's container and build HTTP APIs using Spring Boot.
 
-### Exercise 25 — Spring Core and Spring Boot
+### Exercise 25 - Spring Core and Spring Boot
 
 **Concepts to learn**
 - Inversion of Control and Dependency Injection.
@@ -727,7 +727,7 @@ Git is already familiar and remains part of normal project work; no separate Git
 - [ ] You can explain how Spring creates, configures, and injects application objects.
 - [ ] You can explain what Spring Boot auto-configuration contributes.
 
-### Exercise 26 — HTTP and REST API Development
+### Exercise 26 - HTTP and REST API Development
 
 **Concepts to learn**
 - HTTP request/response model, methods, headers, and status codes.
@@ -762,7 +762,7 @@ Git is already familiar and remains part of normal project work; no separate Git
 
 **Objective:** Persist application data with JPA/Hibernate and secure application resources.
 
-### Exercise 27 — JPA, Hibernate, and Database Transactions
+### Exercise 27 - JPA, Hibernate, and Database Transactions
 
 **Concepts to learn**
 - ORM purpose and trade-offs.
@@ -797,7 +797,7 @@ Git is already familiar and remains part of normal project work; no separate Git
 - [ ] You understand how entity state becomes database changes.
 - [ ] You can identify common mapping, transaction, and query-performance problems.
 
-### Exercise 28 — Spring Security, Authentication, and Authorization
+### Exercise 28 - Spring Security, Authentication, and Authorization
 
 **Concepts to learn**
 - Authentication versus authorization.
@@ -835,7 +835,7 @@ Git is already familiar and remains part of normal project work; no separate Git
 
 **Objective:** Understand the design and operational concerns that arise after a basic database-backed API works.
 
-### Exercise 29 — Backend Architecture and Maintainability
+### Exercise 29 - Backend Architecture and Maintainability
 
 **Concepts to learn**
 - Layered architecture and Controller-Service-Repository separation.
@@ -856,7 +856,7 @@ Git is already familiar and remains part of normal project work; no separate Git
 - [ ] You can explain how a request moves through the application and where each responsibility belongs.
 - [ ] You can justify the architecture without applying patterns mechanically.
 
-### Exercise 30 — Caching and Performance
+### Exercise 30 - Caching and Performance
 
 **Concepts to learn**
 - Why and when to cache.
@@ -879,7 +879,7 @@ Git is already familiar and remains part of normal project work; no separate Git
 - [ ] You can explain the consistency trade-offs and why cache invalidation is difficult.
 - [ ] You do not add caching where it provides no meaningful benefit.
 
-### Exercise 31 — Asynchronous Processing and Messaging
+### Exercise 31 - Asynchronous Processing and Messaging
 
 **Concepts to learn**
 - Synchronous request processing versus background work.
@@ -907,7 +907,7 @@ Git is already familiar and remains part of normal project work; no separate Git
 - [ ] You can explain when to use in-process background work versus a message broker.
 - [ ] You understand that retries require idempotency and that message delivery is not automatically exactly-once business processing.
 
-### Exercise 32 — API Reliability and Observability
+### Exercise 32 - API Reliability and Observability
 
 **Concepts to learn**
 - Timeouts and bounded retries.
@@ -944,7 +944,7 @@ Git is already familiar and remains part of normal project work; no separate Git
 
 **Objective:** Understand how to package, configure, deploy, and operate a backend service.
 
-### Exercise 33 — Package, Containerize, and Deploy a Backend Application
+### Exercise 33 - Package, Containerize, and Deploy a Backend Application
 
 **Concepts to learn**
 - Executable JAR packaging.
@@ -980,7 +980,7 @@ Git is already familiar and remains part of normal project work; no separate Git
 
 These are application checkpoints, not additional algorithm exercises. They should demonstrate that the concepts above work together.
 
-## Project 1 — Small Java Domain Application
+## Project 1 - Small Java Domain Application
 
 Use one domain (banking, library, or inventory) to apply OOP, exceptions, collections, generics where appropriate, and tests. Do not build all three.
 
@@ -991,7 +991,7 @@ Use one domain (banking, library, or inventory) to apply OOP, exceptions, collec
 - [ ] Handle invalid operations with suitable exceptions.
 - [ ] Add unit tests.
 
-## Project 2 — Database-Backed Spring Boot API
+## Project 2 - Database-Backed Spring Boot API
 
 Use one API (task management, expense tracking, or inventory) throughout the backend phases instead of creating a new application for every concept.
 
