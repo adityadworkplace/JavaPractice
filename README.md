@@ -283,11 +283,11 @@ The exercises introduce the language features needed to write Java programs. Do 
 - [x] Model a bank account with private state and public operations.
 - [x] Add constructors that enforce valid initial state.
 - [x] Explain which members should be static and which should belong to each object.
-- [ ] Demonstrate how two references can refer to the same object.
+- [x] Demonstrate how two references can refer to the same object.
 
 **Done when**
 - [x] State cannot be changed through uncontrolled public field access.
-- [ ] You can explain object creation, initialization, and reference behavior.
+- [x] You can explain object creation, initialization, and reference behavior.
 
 ### Exercise 9 - Object Relationships and Composition
 
