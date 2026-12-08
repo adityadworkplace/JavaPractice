@@ -274,19 +274,19 @@ The exercises introduce the language features needed to write Java programs. Do 
 - Classes, objects, fields, and instance methods.
 - Constructors, constructor overloading, and constructor chaining.
 - `this`, `static`, and instance members.
-- Access modifiers: `private`, package-private, `protected`, and `public`.
+- Access modifiers: `private`, default, `protected`, and `public`.
 - Encapsulation and controlled state changes.
 - Object references and `null`.
 - Initialization order and field defaults.
 
 **Small implementation checks**
-- [ ] Model a bank account with private state and public operations.
-- [ ] Add constructors that enforce valid initial state.
-- [ ] Explain which members should be static and which should belong to each object.
+- [x] Model a bank account with private state and public operations.
+- [x] Add constructors that enforce valid initial state.
+- [x] Explain which members should be static and which should belong to each object.
 - [ ] Demonstrate how two references can refer to the same object.
 
 **Done when**
-- [ ] State cannot be changed through uncontrolled public field access.
+- [x] State cannot be changed through uncontrolled public field access.
 - [ ] You can explain object creation, initialization, and reference behavior.
 
 ### Exercise 9 - Object Relationships and Composition
